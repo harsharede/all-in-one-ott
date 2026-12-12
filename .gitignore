@@ -1,0 +1,5 @@
+.tmdb_key
+.DS_Store
+node_modules/
+out/
+.vercel

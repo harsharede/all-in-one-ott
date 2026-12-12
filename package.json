@@ -1,0 +1,16 @@
+{
+  "name": "all-in-one-ott",
+  "private": true,
+  "type": "module",
+  "description": "Stremio / Nuvio addon: every film and series on OTT in Indian languages and English, newest first, with app stickers.",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "data": "node scripts/build-data.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "sharp": "^0.35.6"
+  }
+}
